@@ -2,7 +2,7 @@
 
 ## Vývojová vydání
 
-[Pokladna 0.6.12-dev](development/pokladna/KlikTel-Pokladna-0.6.12-dev.apk?raw=true) je určená pro zkoušení s fiktivními daty. Další verze ověříte přímo v nabídce Nastavení → Zkontrolovat aktualizace. Instalaci potvrdíte v Androidu.
+[Pokladna 0.6.13-dev](development/pokladna/KlikTel-Pokladna-0.6.13-dev.apk?raw=true) je určená pro zkoušení s fiktivními daty. Další verze ověříte přímo v nabídce Nastavení → Zkontrolovat aktualizace. Instalaci potvrdíte v Androidu.
 
 ## Stabilní vydání
 
