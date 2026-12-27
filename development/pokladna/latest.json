@@ -1,7 +1,7 @@
 {
   "package": "cz.kliktel.pokladna.pilot",
   "channel": "development",
-  "versionCode": 97,
-  "versionName": "0.6.88-dev",
-  "sha256": "239f467a197e24e76753f1d4e518ce86aa051dcf85c35d8a4df478095cb526fe"
+  "versionCode": 98,
+  "versionName": "0.6.89-dev",
+  "sha256": "fc7730298c139ae9e59d7da4e2e79bc0c90c77c1e61b87fe5d370b8837069e58"
 }
