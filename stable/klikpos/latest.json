@@ -1,7 +1,7 @@
 {
   "package": "cz.klikpos.app",
-  "versionCode": 109,
-  "versionName": "0.7.0",
-  "sha256": "aae567d29bcd3940c71f4a494af6dfa5cb236db6d3fd756363433e3d5d1bb635",
+  "versionCode": 110,
+  "versionName": "0.7.1",
+  "sha256": "e9777f182f71127983fdffd8ec3feb1efebd7e9b2e3cb533349a5178f1075154",
   "signer": "7e8197f3fa8f65dbec551ec59cdc27c2dbcd23102d65151b3c5d7bb16277d08b"
 }
