@@ -2,11 +2,11 @@
 
 ## Vývojová vydání
 
-[KlikPOS 0.6.99-dev](development/pokladna/KlikTel-Pokladna-0.6.99-dev.apk?raw=true) je určená pro zkoušení s fiktivními daty. Další verze ověříte přímo v nabídce Nastavení → Zkontrolovat aktualizace. Instalaci potvrdíte v Androidu.
+[KlikPOS 0.7.0-dev](development/pokladna/KlikTel-Pokladna-0.7.0-dev.apk?raw=true) je určená pro zkoušení s fiktivními daty. Další verze ověříte přímo v nabídce Nastavení → Zkontrolovat aktualizace. Instalaci potvrdíte v Androidu.
 
 ## Stabilní vydání
 
-[KlikPOS EET 2.0 · 0.6.99](stable/klikpos/KlikPOS-0.6.99.apk?raw=true) · cz.klikpos.app · aktualizace přes F-Droid KlikTelu. Stabilní verze má samostatná data a vyžaduje vlastní spárování. Před odinstalací vývojové verze synchronizujte všechny prodeje a uložte místní uzávěrky.
+[KlikPOS EET 2.0 · 0.7.0](stable/klikpos/KlikPOS-0.7.0.apk?raw=true) · cz.klikpos.app · aktualizace přes F-Droid KlikTelu. Stabilní verze má samostatná data a vyžaduje vlastní spárování. Před odinstalací vývojové verze synchronizujte všechny prodeje a uložte místní uzávěrky.
 
 KlikPOS EET 2.0 propojuje prodejní terminál, sklad a e-shop. V části Správa obchodu → Provozovny a pokladny lze vložit vlastní certifikát z DIS+. Evidence je ve výchozím stavu vypnutá.
 
@@ -17,3 +17,5 @@ KlikPOS 0.6.96 a 0.6.96-dev (105) podporují prodej do mínusu s upozorněním p
 KlikPOS 0.6.97 a 0.6.97-dev (106) přidávají průvodce prvním prodejem s Kikinou. Volba Rezervace e-shopu se objeví při čekající rezervaci ve vybraném skladu. Dokončení prodeje v ostrém obchodě vystaví skutečnou účtenku. Před aktualizací synchronizujte pokladnu a zůstaňte ve svém kanálu.
 
 KlikPOS 0.6.99 a 0.6.99-dev (108) zobrazují v pokladně nejprve hlavní kategorie. Po výběru se otevřou podkategorie. Ikona domečku vás vrátí do hlavní nabídky bez změny rozpracovaného účtu.
+
+KlikPOS 0.7.0 a 0.7.0-dev (109) podporují sady a komplety ve Skladu+ a Gastru. Manažer po přihlášení PINem otevře Sortiment a sklad a u prázdné karty v kusech zvolí ••• → Vytvořit sadu. Před použitím synchronizujte a aktualizujte všechny pokladny.
